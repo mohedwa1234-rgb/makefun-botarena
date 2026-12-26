@@ -61,3 +61,29 @@ footer{padding:6px 28px 22px;color:var(--muted);font-size:13px;max-width:1280px;
 h3{margin:4px 0 10px}
 @media(max-width:900px){.stage,.grid2{grid-template-columns:1fr}h1{font-size:34px}.seedhash.big{font-size:28px}}
 #lb-out td:nth-child(2),#lb-out th:nth-child(2){text-align:left}
+.avatar{width:52px;height:52px;margin:4px auto 0;border-radius:50%;background:var(--teal);color:#04241c;font-size:28px;font-weight:800;line-height:52px}
+.botcard.b .avatar{background:var(--accent);color:#1a1200}
+.blurb{color:var(--muted);font-size:13px;min-height:17px}
+.winbadge{display:inline-block;background:var(--teal);color:#04241c;font-weight:800;border-radius:999px;padding:4px 14px;margin:4px 0 2px}
+.winbadge.ghost{background:transparent;color:transparent}
+.pips{display:flex;gap:2px;justify-content:center;margin:5px 0}
+.pips i{width:9px;height:9px;border-radius:2px;background:var(--panel2);border:1px solid var(--line)}
+.pips i.on{background:var(--teal)}.botcard.b .pips i.on{background:var(--accent)}
+.statrow{display:flex;gap:14px;justify-content:center;color:var(--muted);font-size:14px;margin-top:6px;flex-wrap:wrap}
+.statrow b{color:var(--ink)}
+.race{display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:8px 18px;margin-bottom:14px;font-size:17px}
+.racebar{flex:1;height:16px;background:var(--accent);border-radius:8px;overflow:hidden}
+.racebar i{display:block;height:100%;background:var(--teal)}
+.sizeblocks{display:flex;gap:5px;justify-content:center;margin:2px 0 8px}
+.sizeblocks i{width:30px;height:16px;border-radius:4px;background:var(--panel2);border:1px solid var(--line)}
+.sizeblocks i.on{background:var(--accent)}
+.legend{display:flex;gap:14px;justify-content:center;color:var(--muted);font-size:12px;margin-top:7px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.legend i.s0{background:var(--teal)}.legend i.s1{background:var(--accent)}.legend i.none{background:#33465c}
+.points{font-size:22px}
+.avgbar{height:7px;background:var(--panel2);border-radius:4px;overflow:hidden;margin-top:3px;min-width:90px}
+.avgbar i{display:block;height:100%;background:var(--teal)}
+.diffbanner{font-size:21px;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0}
+.diffbanner .pos-diff,.diffbanner .neg-diff{font-size:30px}
+.stage{margin-bottom:10px}.card{margin-bottom:10px}
+.loglist{max-height:86px}
